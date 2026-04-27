@@ -1,0 +1,12 @@
+[
+  { "word": "apple", "meaning": "A common fruit with sweet taste." },
+  { "word": "algorithm", "meaning": "A sequence of steps to solve a problem." },
+  { "word": "binary", "meaning": "A number system using 0 and 1." },
+  { "word": "cache", "meaning": "Temporary storage for faster access." },
+  { "word": "database", "meaning": "An organized collection of data." },
+  { "word": "flutter", "meaning": "A UI toolkit from Google." },
+  { "word": "json", "meaning": "A text format for structured data exchange." },
+  { "word": "offline", "meaning": "Works without internet connection." },
+  { "word": "sqlite", "meaning": "A lightweight embedded SQL database engine." },
+  { "word": "widget", "meaning": "A building block for Flutter UI." }
+]
